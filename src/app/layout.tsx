@@ -13,10 +13,30 @@ const geistMono = Ephesis({
   weight: "400"
 });
 
-// <body className={`${inter.variable} ${playfair.variable} font-sans`}>
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  "https://ritika-shrestha-portfolio.vercel.app";
+
+const title = "Ritika Shrestha | Software Engineer";
+const description =
+  "Portfolio of Ritika Shrestha, Software Engineer: projects, skills and experience.";
+
 export const metadata: Metadata = {
-  title: "Ritika Shrestha | Software Engineer",
-  description: "Personal Portfolio Website",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Ritika Shrestha",
+    title,
+    description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function RootLayout({
