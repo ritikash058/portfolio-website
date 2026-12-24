@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { NavLink, MobileNavLink } from "./Navbar";
 import { MenuIcon, CloseIcon } from "@/utils/icon";
 import Footer from "./Footer";
+import SparkEffects from "./SparkEffects";
 
 interface MasterLayoutProps {
   children: React.ReactNode;
@@ -71,6 +72,7 @@ const MasterLayout = ({ children }: MasterLayoutProps) => {
       e.preventDefault();
       const el = document.querySelector(href);
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      else window.location.href = `/${href}`; // section lives on the home page
       setIsMenuOpen(false);
     }
   };
@@ -183,6 +185,7 @@ const MasterLayout = ({ children }: MasterLayoutProps) => {
       <main className="bg min-h-screen overflow-x-hidden">{children}</main>
 
       <Footer />
+      <SparkEffects />
     </>
   );
 };

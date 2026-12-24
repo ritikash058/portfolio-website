@@ -213,3 +213,12 @@ html {
 @keyframes drift2 {
   to { transform: translate3d(-100px, -160px, 0); }
 }
+/* Custom cursor from SparkEffects: hide the native one, keep the text caret in fields */
+html.spark-cursor,
+html.spark-cursor * {
+  cursor: none !important;
+}
+html.spark-cursor input,
+html.spark-cursor textarea {
+  cursor: text !important;
+}

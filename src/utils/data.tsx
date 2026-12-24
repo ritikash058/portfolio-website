@@ -57,7 +57,8 @@ export const projects = [
     tags: ["React Native", "Node.js", "Express", "Postgres"],
     image: "/njangi.png",
     type: "Mobile Application + Website",
-    liveUrl:"https://play.google.com/store/apps/details?id=com.zerologicspace.njangi&hl=en_US"
+    liveUrl: "https://njangibiz.com",
+    // liveUrl:"https://play.google.com/store/apps/details?id=com.zerologicspace.njangi&hl=en_US"
 
   },
   {

@@ -1,7 +1,10 @@
-export function NavLink({ href, active, children }: any) {
+export function NavLink({ href, active, children, onClick, target, rel }: any) {
     return (
         <a
             href={href}
+            onClick={onClick}
+            target={target}
+            rel={rel}
             className="relative group inline-block px-1 py-2 font-medium transition-colors duration-300"
         >
             <span className={`block ${active ? 'text-indigo-600' : 'text-gray-700'}`}>

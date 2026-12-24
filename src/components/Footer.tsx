@@ -7,7 +7,7 @@ import {
 import ContactInfoItem from "./ContactInfo";
 const Footer = () => {
     return(
-        <footer id="contact" className="footer border-t border-gray-200 py-5">
+        <footer className="footer border-t border-gray-200 py-5">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-row justify-between items-center">
                 <div className="text-center md:text-left mb-4 md:mb-0">
                     <p className="text-gray-600">
@@ -15,7 +15,7 @@ const Footer = () => {
                     </p>
                 </div>
                 <div className="flex items-center gap-4" >
-                    <ContactInfoItem icon={<EmailIcon />}  value="ritikashrestha05@gmail.com" link="mailto:ritikashrestha058@gmail.com" />
+                    <ContactInfoItem icon={<EmailIcon />}  value="ritikashrestha058@gmail.com" link="mailto:ritikashrestha058@gmail.com" />
                     <ContactInfoItem icon={<GitHubIcon />}  value="github.com/ritikash058" link="https://github.com/ritikash058" />
                     <ContactInfoItem icon={<LinkedInIcon />}  value="linkedin.com/in/ritika-shresth" link="https://linkedin.com/in/ritika-shresth" />
                 </div>

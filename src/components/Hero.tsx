@@ -25,6 +25,12 @@ export default function Hero() {
           Full Stack Developer
         </p>
 
+        <p className="mt-5 md:mt-6 max-w-2xl mx-auto text-base md:text-lg text-slate-600 leading-relaxed animate-[fadeUp_1s_ease-out_0.45s_both]">
+          I build fast, scalable web and mobile apps with React, Next.js,
+          React Native and Node.js, from clean interfaces to secure APIs and
+          payment integrations.
+        </p>
+
         <div className="mt-12 flex items-center justify-center gap-4 animate-[fadeUp_1s_ease-out_0.6s_both]">
           <button
             onClick={() => go("#projects")}
