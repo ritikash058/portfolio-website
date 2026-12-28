@@ -12,7 +12,7 @@ export const projects = [
     tags: ["React", "TailwindCSS", "Node.js", "Express", "Postgres"],
     image: "/recs.png",
     type: "Website",
-    liveUrl: "https://recshomes.com/", 
+    liveUrl: "https://recshomes.com/",
   },
   {
     title: "Lumle Restaurant and Bar",
@@ -130,6 +130,35 @@ export const projects = [
     image: "/grabloco.png",
     type: "Mobile Application + Website",
     liveUrl : "https://grabloco.com/"
+  },
+];
+
+// Things I build for fun. `image` is optional: without one the card shows `emoji`.
+export const personalProjects = [
+  {
+    title: "Year in Pages",
+    description:
+      "A cosy log of every book I read in a year. Add books, track your reading and install it on your phone or desktop like an app.",
+    tags: ["PWA", "Installable", "Books"],
+    emoji: "📚",
+    type: "Web App",
+    liveUrl: "https://my-reading-year.vercel.app/",
+  },
+  {
+    title: "Cheer Up",
+    description:
+      "A tiny desktop app that sends a cheerful, good-vibes notification every hour to brighten your workday.",
+    tags: ["Desktop App", "Notifications"],
+    emoji: "🌼",
+    type: "Desktop App",
+  },
+  {
+    title: "ToolCircle",
+    description:
+      "Lend and borrow household tools with your neighbours, by neighbours. Why buy a drill you'll use once?",
+    tags: ["Community", "Sharing"],
+    emoji: "🧰",
+    type: "Web App",
   },
 ];
 

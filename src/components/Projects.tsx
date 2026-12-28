@@ -1,8 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import ProjectCard from "@/components/ProjectCard";
-import { projects } from "@/utils/data";
+import ProjectCarousel from "@/components/ProjectCarousel";
+import { projects, personalProjects } from "@/utils/data";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 export default function Projects() {
@@ -18,6 +18,13 @@ export default function Projects() {
   const grid = useScrollAnimation<HTMLDivElement>("fade-up", {
     threshold: 0.1,
     delay: 300,
+  });
+  const personalHeader = useScrollAnimation<HTMLDivElement>("fade-up", {
+    threshold: 0.2,
+  });
+  const personalGrid = useScrollAnimation<HTMLDivElement>("fade-up", {
+    threshold: 0.1,
+    delay: 200,
   });
 
   const types = useMemo(
@@ -57,7 +64,9 @@ export default function Projects() {
           {types.map((t) => (
             <button
               key={t}
-              onClick={() => setFilter(t)}
+              onClick={() => {
+                setFilter(t);
+              }}
               className={`px-5 py-2 rounded-full text-sm font-medium transition ${
                 filter === t
                   ? "bg-indigo-600 text-white shadow-md shadow-indigo-500/30"
@@ -69,13 +78,30 @@ export default function Projects() {
           ))}
         </div>
 
+        <div ref={grid.ref} className={grid.className}>
+          <ProjectCarousel items={filtered} label="Featured projects" resetKey={filter} />
+        </div>
+
+        {/* Personal projects */}
         <div
-          ref={grid.ref}
-          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ${grid.className}`}
+          ref={personalHeader.ref}
+          className={`text-center mt-24 mb-12 ${personalHeader.className}`}
         >
-          {filtered.map((project, index) => (
-            <ProjectCard key={`${project.title}-${index}`} {...project} />
-          ))}
+          <span className="text-sm font-semibold text-indigo-600 uppercase tracking-wider">
+            Just for Fun
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
+            Personal Projects
+          </h2>
+          <div className="w-20 h-1 bg-indigo-600 mx-auto mb-8" />
+          <p className="text-gray-600 max-w-2xl mx-auto">
+            Little things I build in my free time, for myself, my friends and
+            my neighbours.
+          </p>
+        </div>
+
+        <div ref={personalGrid.ref} className={personalGrid.className}>
+          <ProjectCarousel items={personalProjects} label="Personal projects" />
         </div>
       </div>
     </section>

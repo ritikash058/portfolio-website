@@ -4,7 +4,8 @@ interface ProjectCardProps {
   title: string;
   description: string;
   tags: string[];
-  image: string;
+  image?: string;
+  emoji?: string;
   type: string;
   liveUrl?: string;
   githubUrl?: string;
@@ -15,6 +16,7 @@ export default function ProjectCard({
   description,
   tags,
   image,
+  emoji,
   type,
   liveUrl,
   githubUrl,
@@ -23,12 +25,21 @@ export default function ProjectCard({
     <div className="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 flex flex-col">
       {/* Image */}
       <div className="relative h-52 overflow-hidden bg-gradient-to-br from-indigo-50 to-purple-50">
-        <img
-          src={image}
-          alt={title}
-          loading="lazy"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-        />
+        {image ? (
+          <img
+            src={image}
+            alt={title}
+            loading="lazy"
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+        ) : (
+          <div
+            aria-hidden="true"
+            className="w-full h-full flex items-center justify-center text-7xl bg-gradient-to-br from-indigo-100 via-purple-50 to-pink-100 group-hover:scale-105 transition-transform duration-500"
+          >
+            {emoji ?? title.charAt(0)}
+          </div>
+        )}
         <span className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-indigo-700 px-3 py-1 text-xs font-semibold rounded-full shadow-sm">
           {type}
         </span>
@@ -46,7 +57,7 @@ export default function ProjectCard({
             </a>
           ) : (
             <span className="px-4 py-2 bg-white/20 text-white rounded-lg text-sm">
-              Private Project
+              {liveUrl === undefined && emoji ? "Coming Soon" : "Private Project"}
             </span>
           )}
           {githubUrl && (

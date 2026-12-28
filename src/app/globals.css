@@ -222,3 +222,11 @@ html.spark-cursor input,
 html.spark-cursor textarea {
   cursor: text !important;
 }
+
+/* Hide a scrollbar but keep the area scrollable (used by the projects carousel) */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
