@@ -163,7 +163,7 @@ export const personalProjects = [
     emoji: "🧰",
     image: "/tool-circle.png",
     type: "Web + Mobile App",
-    liveUrl: "https://toolcircle.vercel.app/"
+    liveUrl: "https://toolcircle-tan.vercel.app/"
   },
   {
     title: "Melodaria",
