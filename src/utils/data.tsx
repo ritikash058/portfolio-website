@@ -161,7 +161,7 @@ export const personalProjects = [
       "Lend and borrow household tools with your neighbours, by neighbours. Why buy a drill you'll use once?",
     tags: ["Flutter", "Supabase"],
     emoji: "🧰",
-    image: "/tool-circle.png"
+    image: "/tool-circle.png",
     type: "Web + Mobile App",
     liveUrl: "https://toolcircle.vercel.app/"
   },
