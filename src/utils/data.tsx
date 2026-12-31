@@ -136,29 +136,44 @@ export const projects = [
 // Things I build for fun. `image` is optional: without one the card shows `emoji`.
 export const personalProjects = [
   {
-    title: "Year in Pages",
+    title: "Between Pages",
     description:
       "A cosy log of every book I read in a year. Add books, track your reading and install it on your phone or desktop like an app.",
-    tags: ["PWA", "Installable", "Books"],
+    tags: ["PWA", "React", "Supabase", "Vite"],
     emoji: "📚",
+    image: "/year-in-pages.png",
     type: "Web App",
-    liveUrl: "https://my-reading-year.vercel.app/",
+    liveUrl: "https://lifebetweenpages.vercel.app/",
   },
   {
     title: "Cheer Up",
     description:
       "A tiny desktop app that sends a cheerful, good-vibes notification every hour to brighten your workday.",
-    tags: ["Desktop App", "Notifications"],
+    tags: ["Electron" , "React"],
     emoji: "🌼",
+    image: "/cheer-up.png",
     type: "Desktop App",
+    liveUrl: "https://github.com/ritikash058/cheer-up"
   },
   {
     title: "ToolCircle",
     description:
       "Lend and borrow household tools with your neighbours, by neighbours. Why buy a drill you'll use once?",
-    tags: ["Community", "Sharing"],
+    tags: ["Flutter", "Supabase"],
     emoji: "🧰",
-    type: "Web App",
+    image: "/tool-circle.png"
+    type: "Web + Mobile App",
+    liveUrl: "https://toolcircle.vercel.app/"
+  },
+  {
+    title: "Melodaria",
+    description:
+      "A tiny desktop app that plays music.",
+    tags: ["Electron" , "React"],
+    emoji: "🌼",
+    image: "/music.png",
+    type: "Desktop App",
+    liveUrl: "https://github.com/ritikash058/audio-player"
   },
 ];
 
@@ -211,7 +226,7 @@ export const experiences = [
     period: "2024 — Present",
     description:
       "Building web and cross-plaform mobile applications with Next.js, React Native, Node.js, and PostgreSQL. Led payment integrations (eSewa, Khalti, FonePay, Paytrail, Stripe) and shipped reusable auth packages used across client projects.",
-    tags: ["Next.js", "Node.js", "PostgreSQL", "AWS" , "React Native"],
+    tags: ["Next.js", "Node.js", "PostgreSQL", "AWS" , "React Native", "Git"],
   },
   {
     role: "Frontend Developer",
@@ -219,6 +234,13 @@ export const experiences = [
     period: "2023 — 2024",
     description:
       "Delivered responsive marketing sites and dashboards for clients across real estate, hospitality, and travel verticals.",
-    tags: ["React", "TailwindCSS", "Express", "Next.js"],
+    tags: ["React", "TailwindCSS", "Express", "Next.js", "Git"],
   },
+  {
+    role: "Student",
+    company: "Kathford International College",
+    period: "2019-2024",
+    description: "Completed my bachelor's degree with a focus on computer science and web development.",
+    tags: ["HTML", "CSS", "JS", "React", "Django" , "Git"]
+  }
 ];

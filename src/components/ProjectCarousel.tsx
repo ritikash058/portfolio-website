@@ -31,8 +31,11 @@ export default function ProjectCarousel({
   const updateNav = useCallback(() => {
     const el = trackRef.current;
     if (!el) return;
-    const pages = Math.max(1, Math.round(el.scrollWidth / el.clientWidth));
-    const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
+    // Overflow of even part of one card counts as another page, so 4 cards
+    // with 3 visible gives 2 pages (rounding the ratio used to give 1).
+    const overflow = el.scrollWidth - el.clientWidth;
+    const pages = overflow <= 4 ? 1 : 1 + Math.ceil((overflow - 4) / el.clientWidth);
+    const atEnd = el.scrollLeft >= overflow - 4;
     setPageCount(pages);
     setPage(atEnd ? pages - 1 : Math.round(el.scrollLeft / el.clientWidth));
   }, []);

@@ -24,13 +24,13 @@ export default function ProjectCard({
   return (
     <div className="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 flex flex-col">
       {/* Image */}
-      <div className="relative h-52 overflow-hidden bg-gradient-to-br from-indigo-50 to-purple-50">
+      <div className="relative h-52 overflow-hidden bg-gradient-to-br from-indigo-0 to-purple-50">
         {image ? (
           <img
             src={image}
             alt={title}
             loading="lazy"
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
           />
         ) : (
           <div

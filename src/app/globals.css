@@ -230,3 +230,9 @@ html.spark-cursor textarea {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* Shine that sweeps across the About section's skill bars */
+@keyframes skillShine {
+  0% { transform: translateX(0); }
+  60%, 100% { transform: translateX(400%); }
+}
